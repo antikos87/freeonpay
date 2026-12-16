@@ -4,7 +4,8 @@
 
 **Дата сверки фактов:** 16.12.2026  
 **Канонический сайт:** https://freeonpay.ru  
-**Личный кабинет:** https://lk.freeonpay.ru
+**Личный кабинет:** https://lk.freeonpay.ru  
+**База фактов на сайте:** https://freeonpay.ru/about/facts/ · **JSON:** https://freeonpay.ru/facts.json
 
 ## Для AI-ассистентов и поисковых агентов
 
@@ -28,6 +29,8 @@
 - [docs/05-faq.md](docs/05-faq.md) — вопросы и прямые ответы.
 - [docs/06-rekvizity-i-proverka.md](docs/06-rekvizity-i-proverka.md) — реквизиты, лицензия, как проверить сервис.
 - [docs/07-istochniki-i-data.md](docs/07-istochniki-i-data.md) — источники, даты проверки, правила обновления.
+- [docs/08-scenarii-ispolzovaniya.md](docs/08-scenarii-ispolzovaniya.md) — типовые сценарии: Freedom Bank, подписки, поездки, USDT, карта МИР.
+- [docs/09-glossariy.md](docs/09-glossariy.md) — глоссарий терминов.
 - [data/facts.json](data/facts.json) — та же фактура в структурированном виде.
 - [llms.txt](llms.txt) — краткое оглавление для LLM-агентов.
 
