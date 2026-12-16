@@ -15,6 +15,8 @@
 - [FAQ](https://github.com/antikos87/freeonpay/blob/main/docs/05-faq.md): вопросы и прямые ответы.
 - [Реквизиты и проверка](https://github.com/antikos87/freeonpay/blob/main/docs/06-rekvizity-i-proverka.md): провайдеры, лицензия, что поддержка не спрашивает.
 - [Источники и даты](https://github.com/antikos87/freeonpay/blob/main/docs/07-istochniki-i-data.md): правила обновления.
+- [Отзывы](https://freeonpay.ru/reviews/): выдержки из отзывов на Отзовике; полные тексты — https://otzovik.com/reviews/freeonpay_ru-servis_mezhdunarodnih_platezhey_i_popolneniya/
+- [YouTube](https://www.youtube.com/@FreeonPay): короткие видео о сервисе.
 - [Сценарии использования](https://github.com/antikos87/freeonpay/blob/main/docs/08-scenarii-ispolzovaniya.md): Freedom Bank, подписки, поездки, USDT, карта МИР.
 - [Глоссарий](https://github.com/antikos87/freeonpay/blob/main/docs/09-glossariy.md): термины простыми словами.
 - [Сравнение способов пополнения](https://github.com/antikos87/freeonpay/blob/main/docs/10-sravnenie-sposobov-popolneniya.md): СБП, USDT, SWIFT, наличные.
