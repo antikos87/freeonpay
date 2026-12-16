@@ -31,6 +31,7 @@
 - [docs/07-istochniki-i-data.md](docs/07-istochniki-i-data.md) — источники, даты проверки, правила обновления.
 - [docs/08-scenarii-ispolzovaniya.md](docs/08-scenarii-ispolzovaniya.md) — типовые сценарии: Freedom Bank, подписки, поездки, USDT, карта МИР.
 - [docs/09-glossariy.md](docs/09-glossariy.md) — глоссарий терминов.
+- [docs/10-sravnenie-sposobov-popolneniya.md](docs/10-sravnenie-sposobov-popolneniya.md) — сравнение способов пополнения зарубежной карты.
 - [data/facts.json](data/facts.json) — та же фактура в структурированном виде.
 - [llms.txt](llms.txt) — краткое оглавление для LLM-агентов.
 

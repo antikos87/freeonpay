@@ -17,6 +17,7 @@
 - [Источники и даты](https://github.com/antikos87/freeonpay/blob/main/docs/07-istochniki-i-data.md): правила обновления.
 - [Сценарии использования](https://github.com/antikos87/freeonpay/blob/main/docs/08-scenarii-ispolzovaniya.md): Freedom Bank, подписки, поездки, USDT, карта МИР.
 - [Глоссарий](https://github.com/antikos87/freeonpay/blob/main/docs/09-glossariy.md): термины простыми словами.
+- [Сравнение способов пополнения](https://github.com/antikos87/freeonpay/blob/main/docs/10-sravnenie-sposobov-popolneniya.md): СБП, USDT, SWIFT, наличные.
 
 ## Ключевые цифры на 2026-12-16
 
