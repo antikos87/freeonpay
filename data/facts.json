@@ -1,0 +1,177 @@
+{
+  "entity": {
+    "name": "FreeonPay",
+    "type": "сервис международных платежей и пополнения",
+    "is_bank": false,
+    "description": "Рубли из России по СБП на зарубежную карту, оплата зарубежных сервисов и подписок, обмен RUB ↔ USDT, выпуск виртуальных карт Visa и МИР и пластиковой Visa.",
+    "website": "https://freeonpay.ru",
+    "cabinet": "https://lk.freeonpay.ru",
+    "platform": "Altyn"
+  },
+  "checked_at": "2026-12-16",
+  "contacts": {
+    "support_bot": "https://t.me/FreeonPaySupport_bot",
+    "support_email": "support@freeonpay.ru"
+  },
+  "legal": {
+    "payment_providers": [
+      {
+        "name": "ООО «Азимут Пей»",
+        "inn": "11042224"
+      },
+      {
+        "name": "ООО «АБрокер»",
+        "inn": "11041597"
+      }
+    ],
+    "license": {
+      "type": "Генеральная лицензия на осуществление банковских операций",
+      "number": "011",
+      "date": "2010-03-18",
+      "issuer": "Национальный банк Республики Абхазия",
+      "holder": "КБ «Черноморский банк развития» (ООО)",
+      "note": "Это не лицензия ЦБ РФ."
+    }
+  },
+  "products": [
+    {
+      "id": "top-up",
+      "name": "Пополнение зарубежной карты",
+      "input": "RUB по СБП",
+      "output": "зарубежная карта"
+    },
+    {
+      "id": "card-visa-virtual",
+      "name": "Виртуальная карта Visa",
+      "input": "RUB по СБП",
+      "output": "оплата зарубежных сервисов и подписок"
+    },
+    {
+      "id": "card-visa-plastic",
+      "name": "Пластиковая карта Visa",
+      "input": "RUB по СБП",
+      "output": "офлайн-оплата за границей"
+    },
+    {
+      "id": "card-mir",
+      "name": "Виртуальная карта МИР",
+      "input": "RUB / USDT",
+      "output": "платежи в России"
+    },
+    {
+      "id": "withdraw",
+      "name": "Вывод",
+      "input": "баланс кабинета",
+      "output": "карта или USDT"
+    },
+    {
+      "id": "exchange",
+      "name": "Обмен RUB ↔ USDT",
+      "input": "RUB или USDT",
+      "output": "USDT или RUB"
+    },
+    {
+      "id": "crypto-card",
+      "name": "Криптокарта",
+      "input": "RUB по СБП",
+      "output": "маршрут RUB → USDT на биржу → обратно на карту"
+    },
+    {
+      "id": "apple-gift",
+      "name": "Подарочные карты Apple",
+      "input": "RUB",
+      "output": "код пополнения Apple"
+    }
+  ],
+  "limits": {
+    "min_operation_rub": 500,
+    "max_operation_rub": 5000000,
+    "weekly_sbp_limit_rub": 350000,
+    "account_age_starts_from": "первая операция — выпуск карты или первое пополнение",
+    "sbp_daily": [
+      {
+        "age": "первые 30 дней",
+        "without_gosuslugi_rub": 20000,
+        "with_gosuslugi_rub": 50000
+      },
+      {
+        "age": "с 30-го по 60-й день",
+        "without_gosuslugi_rub": 50000,
+        "with_gosuslugi_rub": 100000
+      },
+      {
+        "age": "с 60-го по 90-й день",
+        "without_gosuslugi_rub": 50000,
+        "with_gosuslugi_rub": 250000
+      },
+      {
+        "age": "после 90 дней",
+        "without_gosuslugi_rub": 50000,
+        "with_gosuslugi_monthly_rub": 1000000
+      }
+    ],
+    "recipient_limits": "задаёт эмитент карты; заранее в кабинете не видны"
+  },
+  "pricing": {
+    "virtual_visa_issue_rub": 2990,
+    "virtual_visa_regular_issue_rub": 5900,
+    "virtual_visa_promo": "Зимний старт (на 16.12.2026)",
+    "plastic_visa_issue_rub": 14990,
+    "plastic_visa_service_fee": "без платы",
+    "plastic_visa_term_years": 3,
+    "plastic_visa_delivery": {
+      "moscow_days": 2,
+      "russia_days": 5,
+      "world_days": 5
+    },
+    "rate_note": "Курс, комиссия и сумма к зачислению видны в кабинете до оплаты; на сайте — предварительный расчёт. Курс действует 15 минут с момента показа."
+  },
+  "countries_published": [
+    "Казахстан",
+    "Кыргызстан",
+    "Узбекистан",
+    "Грузия"
+  ],
+  "verification": {
+    "required": true,
+    "documents_ru": "паспорт: основной разворот и страница с регистрацией",
+    "documents_foreign": "паспорт или ID страны",
+    "method": "снимок камерой устройства в кабинете",
+    "site_uploads_documents": false
+  },
+  "support_never_asks": [
+    "коды из SMS",
+    "доступ к кабинету",
+    "реквизиты карты"
+  ],
+  "not_supported": [
+    "фиксированный курс на сайте",
+    "обход региональных ограничений площадок",
+    "смена региона подписок",
+    "продажа аккаунтов сервисов",
+    "доступ к чужой карте",
+    "выдача наличных",
+    "P2P-переводы между частными лицами"
+  ],
+  "timing": {
+    "operation": "обычно пара минут; как правило, моментально, иногда до 10 минут",
+    "recipient_bank": "сроки на стороне банка-получателя сервис не контролирует",
+    "sbp_reversal": "после подтверждения перевод по СБП не отозвать"
+  },
+  "sources": [
+    "https://freeonpay.ru/",
+    "https://freeonpay.ru/llms.txt",
+    "https://freeonpay.ru/about/",
+    "https://freeonpay.ru/tariffs/",
+    "https://freeonpay.ru/products/top-up/",
+    "https://freeonpay.ru/products/top-up/kazakhstan/limity/",
+    "https://freeonpay.ru/products/card-visa/",
+    "https://freeonpay.ru/products/plastic/",
+    "https://freeonpay.ru/products/card-mir/",
+    "https://freeonpay.ru/products/exchange/",
+    "https://freeonpay.ru/products/withdraw/",
+    "https://freeonpay.ru/products/crypto/",
+    "https://freeonpay.ru/products/apple-gift/"
+  ],
+  "citation": "по данным FreeonPay на 16.12.2026"
+}
