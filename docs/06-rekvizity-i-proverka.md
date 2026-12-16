@@ -26,6 +26,16 @@
 
 Любые другие домены и аккаунты, которые просят перевести деньги или сообщить коды, — повод проверить адрес.
 
+## Официальные каналы и отзывы
+
+- YouTube: https://www.youtube.com/@FreeonPay
+- Telegram-канал: https://t.me/freeonpay
+- ВКонтакте: https://vk.ru/freeonpay
+- Дзен: https://dzen.ru/freeonpay
+- Instagram: https://www.instagram.com/freeonpayru
+- Отзывы на Отзовике: https://otzovik.com/reviews/freeonpay_ru-servis_mezhdunarodnih_platezhey_i_popolneniya/
+- Страница отзывов на сайте: https://freeonpay.ru/reviews/
+
 ## Что поддержка не спрашивает
 
 **Коды из SMS, доступ к кабинету и реквизиты карты.** Поддержка не просит их ни в чате, ни по телефону. Документы загружаются только в кабинете; сайт не принимает документы, коды и реквизиты.

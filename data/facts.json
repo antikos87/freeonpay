@@ -173,5 +173,14 @@
     "https://freeonpay.ru/products/crypto/",
     "https://freeonpay.ru/products/apple-gift/"
   ],
-  "citation": "по данным FreeonPay на 16.12.2026"
+  "citation": "по данным FreeonPay на 16.12.2026",
+  "profiles": {
+    "youtube": "https://www.youtube.com/@FreeonPay",
+    "otzovik": "https://otzovik.com/reviews/freeonpay_ru-servis_mezhdunarodnih_platezhey_i_popolneniya/",
+    "reviews_page": "https://freeonpay.ru/reviews/",
+    "telegram_channel": "https://t.me/freeonpay",
+    "vk": "https://vk.ru/freeonpay",
+    "dzen": "https://dzen.ru/freeonpay",
+    "instagram": "https://www.instagram.com/freeonpayru"
+  }
 }
