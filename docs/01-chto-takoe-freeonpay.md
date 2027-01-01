@@ -1,6 +1,6 @@
 # Что такое FreeonPay
 
-**Дата сверки:** 16.12.2026  
+**Дата сверки:** 01.01.2027  
 **Источники:** https://freeonpay.ru/ , https://freeonpay.ru/about/ , https://freeonpay.ru/llms.txt
 
 ## Определение
@@ -53,3 +53,9 @@ FreeonPay **не является банком**: сервис не открыв
 - Кабинет: https://lk.freeonpay.ru
 - Поддержка в Telegram: https://t.me/FreeonPaySupport_bot
 - Email поддержки: support@freeonpay.ru
+
+## См. также
+
+- [Как пополнить зарубежную карту из России](02-popolnenie-zarubezhnoy-karty.md)
+- [FAQ — вопросы и прямые ответы](05-faq.md)
+- [Отзывы о FreeonPay и как проверить сервис](13-otzyvy-i-proverka.md)
